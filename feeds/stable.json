@@ -124,7 +124,48 @@
       "sha256": "733aedc80040d66a7d9e4beaead662d8d5ee6be1a7e4b0c97b8c642f7fdb7ff9",
       "bytes": 3082635,
       "reviewFingerprint": "0c787dd8ccaf899a95a78fda41e12ed63ecd4cbdb28de9220e70a54e2145045d"
+    },
+    {
+      "dataFormatVersion": 1,
+      "id": "run-47061449788-1-stable",
+      "channel": "stable",
+      "generatedAt": "2026-12-03T07:53:07.941Z",
+      "extension": {
+        "min": "0.26.13",
+        "max": "0.26.13"
+      },
+      "minecraft": {
+        "min": "1.26.60",
+        "max": "1.26.60"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Mojang/bedrock-samples",
+          "revision": "15701fa9c13923f12662984c32c124327e40e3d3",
+          "tag": "v1.26.60.5",
+          "channel": "stable",
+          "available": true,
+          "license": "Minecraft EULA (upstream LICENSE.md)",
+          "attribution": "(c) Mojang AB. All rights reserved."
+        },
+        {
+          "url": "https://github.com/MicrosoftDocs/minecraft-creator",
+          "revision": "b067ea50b9d480f28d621f3c6945f93c2eec9e75",
+          "license": "CC-BY-4.0",
+          "attribution": "Microsoft Learn contributors; descriptions extracted and adapted by Bedrock Workbench."
+        },
+        {
+          "url": "https://github.com/Mojang/minecraft-creator-tools",
+          "revision": "114ebc99f31ba2fd37e7daf71643ea1c9f940fd6",
+          "license": "MIT (supporting reference only; no code included)",
+          "attribution": "Mojang; supporting reference, parser not distributed in data."
+        }
+      ],
+      "url": "https://github.com/bsavage81/bedrock-workbench-data/releases/download/data-run-47061449788-1-stable/snapshot.json",
+      "sha256": "06f75be5bd8dff5911e31d02d1b68d34074b49ea84808cb133deff4af477adb5",
+      "bytes": 3082635,
+      "reviewFingerprint": "810dfe7a10bffd5f6a091d2d10543179197b0fb44e3c04b4ecc74db76b244539"
     }
   ],
-  "generatedAt": "2026-11-17T21:07:47.684Z"
+  "generatedAt": "2026-12-03T07:53:52.440Z"
 }
