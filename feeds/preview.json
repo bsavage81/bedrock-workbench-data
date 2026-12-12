@@ -601,7 +601,57 @@
       "sha256": "8b5e1ed6e9184cb78b3bf6a156a968f62c4d8d9b49ec34c6a194c602055feb06",
       "bytes": 3112931,
       "reviewFingerprint": "a565062e6426e286a5b83c5f595ad2de471c0924217417e2fb7cf6c21291911c"
+    },
+    {
+      "dataFormatVersion": 1,
+      "id": "run-48959501262-1-preview",
+      "channel": "preview",
+      "generatedAt": "2026-12-12T09:49:41.431Z",
+      "extension": {
+        "min": "0.26.13",
+        "max": "0.26.13"
+      },
+      "minecraft": {
+        "min": "1.27.0",
+        "max": "1.27.0"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Mojang/bedrock-samples",
+          "revision": "b471bb1138abd81858007e2454f8dc2526869fa0",
+          "tag": "v1.27.0.22-preview",
+          "channel": "preview",
+          "available": true,
+          "license": "Minecraft EULA (upstream LICENSE.md)",
+          "attribution": "(c) Mojang AB. All rights reserved."
+        },
+        {
+          "url": "https://github.com/MicrosoftDocs/minecraft-creator",
+          "revision": "24411fe84d12e307aafc4c47becf4197a41e7d29",
+          "license": "CC-BY-4.0",
+          "attribution": "Microsoft Learn contributors; descriptions extracted and adapted by Bedrock Workbench."
+        },
+        {
+          "url": "https://github.com/Mojang/minecraft-creator-tools",
+          "revision": "082858f6ecb1cdd3b4e8efb9270aaef1bbeeafcb",
+          "license": "MIT (supporting reference only; no code included)",
+          "attribution": "Mojang; supporting reference, parser not distributed in data."
+        },
+        {
+          "url": "https://github.com/Mojang/bedrock-samples",
+          "revision": "8f675ac1018d3c170a8cc1027421275c7867ad2b",
+          "tag": "v1.26.70.3",
+          "channel": "stable",
+          "available": true,
+          "license": "Minecraft EULA (upstream LICENSE.md)",
+          "attribution": "(c) Mojang AB. All rights reserved."
+        }
+      ],
+      "url": "https://github.com/bsavage81/bedrock-workbench-data/releases/download/data-run-48959501262-1-preview/snapshot.json",
+      "sha256": "1901156425a26ef979aa447fe4011ea216ff00520e0a9ce44253fa30855f6141",
+      "bytes": 3113178,
+      "reviewFingerprint": "7e9ae4cf010805c47bdc1ea1bd84fa67578377efbf618f88bc7b7be3802a19b8"
     }
   ],
-  "generatedAt": "2026-12-10T23:12:55.459Z"
+  "generatedAt": "2026-12-12T09:50:37.870Z"
 }
